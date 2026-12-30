@@ -1,0 +1,29 @@
+{
+  "_id": { "$oid": "6760a1b2c3d4e5f603000105" },
+  "status": "completed",
+  "carId": { "$oid": "6760a1b2c3d4e5f601000001" },
+  "car": {
+    "_id": { "$oid": "6760a1b2c3d4e5f601000001" },
+    "make": "Toyota",
+    "model": "Camry",
+    "plateNumber": "512 ABC 01"
+  },
+  "customerId": { "$oid": "6760a1b2c3d4e5f602000042" },
+  "customer": {
+    "_id": { "$oid": "6760a1b2c3d4e5f602000042" },
+    "fullName": "Aidos Nurlanov",
+    "phone": "+77015551234"
+  },
+  "pickupBranchId": { "$oid": "6760a1b2c3d4e5f600000001" },
+  "returnBranchId": { "$oid": "6760a1b2c3d4e5f600000002" },
+  "startDate": { "$date": "2026-12-10T10:00:00Z" },
+  "endDate": { "$date": "2026-12-13T10:00:00Z" },
+  "days": 3,
+  "dailyRateAtBooking": 28000,
+  "totalPrice": 84000,
+  "currency": "KZT",
+  "startMileageKm": 42010,
+  "endMileageKm": 42350,
+  "paymentStatus": "paid",
+  "createdAt": { "$date": "2026-12-08T14:22:00Z" }
+}

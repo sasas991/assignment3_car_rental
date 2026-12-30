@@ -1,0 +1,68 @@
+{
+  "_id": { "$oid": "6760a1b2c3d4e5f601000001" },
+  "vin": "JTDBR32E830041289",
+  "plateNumber": "512 ABC 01",
+  "make": "Toyota",
+  "model": "Camry",
+  "year": 2023,
+  "category": "sedan",
+  "dailyRate": 28000,
+  "currency": "KZT",
+  "mileageKm": 42350,
+  "status": "available",
+  "currentBranchId": { "$oid": "6760a1b2c3d4e5f600000001" },
+  "branch": {
+    "_id": { "$oid": "6760a1b2c3d4e5f600000001" },
+    "name": "Astana Airport",
+    "city": "Astana"
+  },
+  "specs": {
+    "transmission": "automatic",
+    "fuel": "petrol",
+    "seats": 5,
+    "engineLiters": 2.5,
+    "color": "silver"
+  },
+  "stats": {
+    "totalRentals": 64,
+    "maintenanceCount": 14,
+    "maintenanceCostTotal": 890000
+  },
+  "recentMaintenance": [
+    {
+      "_id": { "$oid": "6760a1b2c3d4e5f604000014" },
+      "date": { "$date": "2026-12-01T09:30:00Z" },
+      "type": "oil_change",
+      "cost": 45000,
+      "mileageKm": 42000
+    },
+    {
+      "_id": { "$oid": "6760a1b2c3d4e5f604000013" },
+      "date": { "$date": "2026-10-18T11:00:00Z" },
+      "type": "tire_swap",
+      "cost": 32000,
+      "mileageKm": 39100
+    },
+    {
+      "_id": { "$oid": "6760a1b2c3d4e5f604000012" },
+      "date": { "$date": "2026-08-22T14:15:00Z" },
+      "type": "brake_pads",
+      "cost": 78000,
+      "mileageKm": 35800
+    },
+    {
+      "_id": { "$oid": "6760a1b2c3d4e5f604000011" },
+      "date": { "$date": "2026-06-10T10:00:00Z" },
+      "type": "inspection",
+      "cost": 25000,
+      "mileageKm": 32400
+    },
+    {
+      "_id": { "$oid": "6760a1b2c3d4e5f604000010" },
+      "date": { "$date": "2026-04-04T09:00:00Z" },
+      "type": "tire_swap",
+      "cost": 30000,
+      "mileageKm": 29050
+    }
+  ]
+}

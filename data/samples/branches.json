@@ -1,0 +1,20 @@
+{
+  "_id": { "$oid": "6760a1b2c3d4e5f600000001" },
+  "code": "AST-AIR",
+  "name": "Astana Airport",
+  "city": "Astana",
+  "address": {
+    "street": "119 Kabanbay Batyr Ave",
+    "postalCode": "010014",
+    "country": "Kazakhstan"
+  },
+  "location": {
+    "type": "Point",
+    "coordinates": [71.4669, 51.0222]
+  },
+  "phone": "+77172702999",
+  "openingHours": "00:00-23:59",
+  "capacity": 45,
+  "isActive": true,
+  "createdAt": { "$date": "2024-03-15T08:00:00Z" }
+}
