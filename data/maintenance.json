@@ -1,0 +1,4525 @@
+[
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000001"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000010"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-07-08T20:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 83538,
+    "cost": 50000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty",
+    "nextDueMileageKm": 93538
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000002"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-12-04T03:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 32981,
+    "cost": 130000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000003"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000019"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-05-14T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 73256,
+    "cost": 47000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Kostanay",
+    "nextDueMileageKm": 83256
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000004"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002f"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-03-31T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 9041,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Oskemen",
+    "nextDueMileageKm": 19041
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000005"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000006"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-05-04T03:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 68150,
+    "cost": 80000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Oskemen"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000006"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-10-16T19:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 24899,
+    "cost": 114000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000007"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-07-12T23:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 62109,
+    "cost": 139000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000008"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-04-27T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 13634,
+    "cost": 41000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty",
+    "nextDueMileageKm": 23634
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000009"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-11-06T22:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 5826,
+    "cost": 39000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana",
+    "nextDueMileageKm": 15826
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400000a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000026"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-03-31T21:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 30302,
+    "cost": 78000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400000b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000f"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "date": {
+      "$date": "2026-10-08T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 56390,
+    "cost": 48000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Atyrau",
+    "nextDueMileageKm": 66390
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400000c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000e"
+    },
+    "date": {
+      "$date": "2026-05-22T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 2001,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Aktau",
+    "nextDueMileageKm": 12001
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400000d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-11-19T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 8487,
+    "cost": 51000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana",
+    "nextDueMileageKm": 18487
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400000e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-11-09T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 6119,
+    "cost": 41000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 16119
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400000f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-06-17T23:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 7691,
+    "cost": 51000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty",
+    "nextDueMileageKm": 17691
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000010"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000005"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "date": {
+      "$date": "2026-03-07T04:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 55132,
+    "cost": 90000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Atyrau"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000011"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-03-08T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 62385,
+    "cost": 41000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 72385
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000012"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-07-26T22:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 75952,
+    "cost": 89000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000013"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-04-11T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 500,
+    "cost": 20000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 10500
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000014"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-12-02T04:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 9083,
+    "cost": 172000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000015"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000007"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-12-14T01:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 10666,
+    "cost": 49000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Oskemen",
+    "nextDueMileageKm": 20666
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000016"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000017"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-06-16T22:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 40671,
+    "cost": 48000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty",
+    "nextDueMileageKm": 50671
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000017"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000e"
+    },
+    "date": {
+      "$date": "2026-10-19T01:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 8599,
+    "cost": 53000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Aktau",
+    "nextDueMileageKm": 18599
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000018"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000030"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-10-26T02:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 63757,
+    "cost": 35000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Pavlodar",
+    "nextDueMileageKm": 73757
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000019"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-05-20T02:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 67848,
+    "cost": 68000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400001a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000033"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-05-25T19:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 20537,
+    "cost": 71000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400001b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000019"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-06-15T23:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 75331,
+    "cost": 72000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400001c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-08-29T20:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 4434,
+    "cost": 22000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana",
+    "nextDueMileageKm": 14434
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400001d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-12-09T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 500,
+    "cost": 51000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 10500
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400001e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000007"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-11-19T02:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 14554,
+    "cost": 34000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Oskemen"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400001f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-11-14T01:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 7926,
+    "cost": 80000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000020"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000028"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "date": {
+      "$date": "2026-03-08T00:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 40738,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000021"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-04-10T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 33995,
+    "cost": 36000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000022"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "date": {
+      "$date": "2026-08-03T02:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 46835,
+    "cost": 66000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000023"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-03-16T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 30582,
+    "cost": 19000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 40582
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000024"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-08-01T19:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 6466,
+    "cost": 18000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 16466
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000025"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-08-09T00:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 8169,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000026"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-11-01T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 71897,
+    "cost": 41000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty",
+    "nextDueMileageKm": 81897
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000027"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000026"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-10-01T00:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 32033,
+    "cost": 33000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000028"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-07-07T03:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 7881,
+    "cost": 70000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000029"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000030"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-05-31T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 54108,
+    "cost": 22000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Pavlodar",
+    "nextDueMileageKm": 64108
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400002a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-03-08T23:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 30370,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 40370
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400002b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-10-04T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 33090,
+    "cost": 48000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 43090
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400002c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-04-01T01:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 19655,
+    "cost": 130000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400002d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-05-21T04:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 17790,
+    "cost": 44000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Kostanay",
+    "nextDueMileageKm": 27790
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400002e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000017"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-04-02T04:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 39097,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty",
+    "nextDueMileageKm": 49097
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400002f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000039"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-08-11T23:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 36714,
+    "cost": 34000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000030"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000011"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-05-07T01:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 74658,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Oskemen",
+    "nextDueMileageKm": 84658
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000031"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-09-27T23:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 10187,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana",
+    "nextDueMileageKm": 20187
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000032"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000030"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-11-08T20:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 53701,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Pavlodar",
+    "nextDueMileageKm": 63701
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000033"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000016"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-08-23T01:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 30921,
+    "cost": 19000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Pavlodar",
+    "nextDueMileageKm": 40921
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000034"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000005"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "date": {
+      "$date": "2026-09-08T19:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 55540,
+    "cost": 164000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Atyrau"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000035"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000005"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "date": {
+      "$date": "2026-06-19T19:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 42855,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Atyrau",
+    "nextDueMileageKm": 52855
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000036"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-05-04T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 5126,
+    "cost": 50000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Karaganda",
+    "nextDueMileageKm": 15126
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000037"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000029"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-07-17T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 20251,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Shymkent",
+    "nextDueMileageKm": 30251
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000038"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-06-13T23:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 77362,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty",
+    "nextDueMileageKm": 87362
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000039"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-09-17T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 67173,
+    "cost": 48000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 77173
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400003a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000007"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-05-23T01:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 14937,
+    "cost": 28000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Oskemen"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400003b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000006"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-03-12T00:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 72928,
+    "cost": 50000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Oskemen",
+    "nextDueMileageKm": 82928
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400003c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-12-09T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 67613,
+    "cost": 22000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 77613
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400003d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000036"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "date": {
+      "$date": "2026-04-09T21:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 13725,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 23725
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400003e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000031"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-11-23T20:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 48970,
+    "cost": 72000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400003f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000039"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-04-27T03:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 32319,
+    "cost": 84000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000040"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000014"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-12-01T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 4819,
+    "cost": 47000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 14819
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000041"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-08-03T01:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 9174,
+    "cost": 31000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000042"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "date": {
+      "$date": "2026-07-28T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 47890,
+    "cost": 20000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Shymkent",
+    "nextDueMileageKm": 57890
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000043"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-05-19T01:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 30269,
+    "cost": 70000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000044"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-08-28T21:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 32830,
+    "cost": 131000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000045"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000025"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "date": {
+      "$date": "2026-05-13T04:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 68559,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000046"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000014"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-06-05T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 500,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana",
+    "nextDueMileageKm": 10500
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000047"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-03-30T02:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 61937,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana",
+    "nextDueMileageKm": 71937
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000048"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-12-19T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 29886,
+    "cost": 36000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 39886
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000049"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-07-25T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 23848,
+    "cost": 25000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 33848
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400004a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000030"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-11-05T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 55184,
+    "cost": 51000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Pavlodar",
+    "nextDueMileageKm": 65184
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400004b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-05-24T23:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 3985,
+    "cost": 92000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400004c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-03-09T20:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 76324,
+    "cost": 98000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400004d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-07-11T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 36405,
+    "cost": 20000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 46405
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400004e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-06-22T20:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 33705,
+    "cost": 40000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 43705
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400004f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000037"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-11-07T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 59015,
+    "cost": 47000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty",
+    "nextDueMileageKm": 69015
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000050"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-12-26T04:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 32402,
+    "cost": 31000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000051"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000035"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "date": {
+      "$date": "2026-04-30T02:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 36756,
+    "cost": 32000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Aktobe"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000052"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-09-30T19:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 591,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000053"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-11-14T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 2793,
+    "cost": 24000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Karaganda",
+    "nextDueMileageKm": 12793
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000054"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000021"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-04-02T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 37723,
+    "cost": 47000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Karaganda",
+    "nextDueMileageKm": 47723
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000055"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-09-14T00:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 66843,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000056"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-04-30T21:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 15021,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty",
+    "nextDueMileageKm": 25021
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000057"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000003"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-09-12T22:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 14999,
+    "cost": 33000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000058"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-12-07T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 28462,
+    "cost": 19000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty",
+    "nextDueMileageKm": 38462
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000059"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-04-10T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 55432,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 65432
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400005a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-07-15T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 500,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Karaganda",
+    "nextDueMileageKm": 10500
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400005b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-09-04T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 5593,
+    "cost": 43000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Kostanay",
+    "nextDueMileageKm": 15593
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400005c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000033"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-09-08T03:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 18395,
+    "cost": 40000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400005d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000003"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-09-09T19:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 17559,
+    "cost": 40000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400005e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000016"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-09-20T23:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 27996,
+    "cost": 34000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Pavlodar"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400005f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000009"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-11-29T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 48467,
+    "cost": 20000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Karaganda",
+    "nextDueMileageKm": 58467
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000060"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-07-07T01:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 55865,
+    "cost": 45000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 65865
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000061"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002c"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-10-02T19:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 43648,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty",
+    "nextDueMileageKm": 53648
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000062"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000005"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "date": {
+      "$date": "2026-04-23T01:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 49778,
+    "cost": 84000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Atyrau"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000063"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-08-25T01:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 74478,
+    "cost": 23000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty",
+    "nextDueMileageKm": 84478
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000064"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-10-13T19:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 10836,
+    "cost": 81000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000065"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-04-15T04:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 25161,
+    "cost": 39000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000066"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-11-08T21:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 26913,
+    "cost": 81000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000067"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000021"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-06-04T01:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 45985,
+    "cost": 39000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Karaganda",
+    "nextDueMileageKm": 55985
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000068"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000f"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "date": {
+      "$date": "2026-12-20T21:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 52478,
+    "cost": 168000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Atyrau"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000069"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-03-06T04:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 2056,
+    "cost": 80000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Karaganda"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400006a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000034"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-06-22T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 48091,
+    "cost": 25000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400006b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000017"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-04-02T04:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 40824,
+    "cost": 23000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty",
+    "nextDueMileageKm": 50824
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400006c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-03-10T01:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 8328,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Karaganda",
+    "nextDueMileageKm": 18328
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400006d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000035"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "date": {
+      "$date": "2026-11-30T20:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 33137,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Aktobe",
+    "nextDueMileageKm": 43137
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400006e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000007"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-12-08T23:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 19300,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Oskemen"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400006f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-09-16T02:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 5745,
+    "cost": 36000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Karaganda"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000070"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000008"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-03-07T01:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 62020,
+    "cost": 32000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000071"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000036"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "date": {
+      "$date": "2026-05-27T00:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 19831,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000072"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000015"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "date": {
+      "$date": "2026-04-04T03:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 1653,
+    "cost": 40000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Aktobe"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000073"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000027"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-08-01T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 39303,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000074"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-11-15T03:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 55385,
+    "cost": 78000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000075"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-11-04T02:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 79757,
+    "cost": 116000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000076"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-04-07T04:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 24029,
+    "cost": 75000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Kostanay"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000077"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000037"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-05-27T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 66980,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000078"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-09-01T20:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 12755,
+    "cost": 86000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000079"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-07-14T21:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 500,
+    "cost": 28000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana",
+    "nextDueMileageKm": 10500
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400007a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000030"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-07-26T19:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 50215,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Pavlodar"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400007b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-04-25T23:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 57485,
+    "cost": 44000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana",
+    "nextDueMileageKm": 67485
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400007c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-10-04T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 58434,
+    "cost": 40000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana",
+    "nextDueMileageKm": 68434
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400007d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-10-12T02:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 79677,
+    "cost": 111000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400007e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003c"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "date": {
+      "$date": "2026-05-18T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 59238,
+    "cost": 24000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 69238
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400007f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000022"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "date": {
+      "$date": "2026-07-19T23:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 51380,
+    "cost": 40000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Aktobe",
+    "nextDueMileageKm": 61380
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000080"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-07-28T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 3732,
+    "cost": 36000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 13732
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000081"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-07-19T02:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 28793,
+    "cost": 81000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000082"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "date": {
+      "$date": "2026-07-30T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 45866,
+    "cost": 44000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Shymkent",
+    "nextDueMileageKm": 55866
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000083"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000026"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-05-16T23:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 38137,
+    "cost": 88000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000084"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000036"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "date": {
+      "$date": "2026-03-22T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 20463,
+    "cost": 45000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 30463
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000085"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-06-30T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 10264,
+    "cost": 46000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana",
+    "nextDueMileageKm": 20264
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000086"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000025"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "date": {
+      "$date": "2026-09-07T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 73748,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty",
+    "nextDueMileageKm": 83748
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000087"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-11-14T20:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 7175,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000088"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-11-30T23:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 79169,
+    "cost": 25000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Almaty",
+    "nextDueMileageKm": 89169
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000089"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000016"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-08-05T23:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 26262,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Pavlodar"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400008a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000034"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-05-15T22:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 57459,
+    "cost": 49000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Shymkent",
+    "nextDueMileageKm": 67459
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400008b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-05-25T22:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 23577,
+    "cost": 98000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400008c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-07-26T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 5670,
+    "cost": 52000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana",
+    "nextDueMileageKm": 15670
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400008d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000037"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-06-20T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 65048,
+    "cost": 18000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty",
+    "nextDueMileageKm": 75048
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400008e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000018"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "date": {
+      "$date": "2026-03-14T02:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 28158,
+    "cost": 32000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Atyrau"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400008f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-07-27T19:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 73497,
+    "cost": 35000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000090"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-12-28T02:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 35975,
+    "cost": 44000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 45975
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000091"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000009"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-08-03T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 42228,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Karaganda",
+    "nextDueMileageKm": 52228
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000092"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-04-21T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 21647,
+    "cost": 28000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 31647
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000093"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-08-18T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 5051,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000094"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-08-19T02:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 39934,
+    "cost": 54000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 49934
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000095"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-10-20T23:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 80726,
+    "cost": 70000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000096"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000016"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-06-30T04:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 26531,
+    "cost": 23000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Pavlodar",
+    "nextDueMileageKm": 36531
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000097"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000025"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "date": {
+      "$date": "2026-09-21T02:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 64307,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty",
+    "nextDueMileageKm": 74307
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000098"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-07-28T00:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 500,
+    "cost": 87000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f604000099"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000006"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-10-17T04:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 64746,
+    "cost": 20000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Oskemen",
+    "nextDueMileageKm": 74746
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400009a"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000016"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-07-08T02:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 27740,
+    "cost": 28000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Pavlodar"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400009b"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-03-17T19:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 56395,
+    "cost": 88000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400009c"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000031"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-10-31T22:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 47773,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty",
+    "nextDueMileageKm": 57773
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400009d"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002f"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-04-27T23:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 7021,
+    "cost": 121000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Oskemen"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400009e"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-04-05T23:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 58466,
+    "cost": 31000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60400009f"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-09-07T02:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 22488,
+    "cost": 93000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a0"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000029"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-09-13T02:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 26082,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Shymkent",
+    "nextDueMileageKm": 36082
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a1"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-05-23T04:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 16492,
+    "cost": 71000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a2"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002c"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-11-28T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 53511,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a3"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-11-10T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 14893,
+    "cost": 28000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty",
+    "nextDueMileageKm": 24893
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a4"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000036"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "date": {
+      "$date": "2026-07-03T04:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 18485,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 28485
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a5"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000039"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-10-07T20:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 32817,
+    "cost": 43000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty",
+    "nextDueMileageKm": 42817
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a6"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-12-21T20:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 6531,
+    "cost": 72000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a7"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "date": {
+      "$date": "2026-03-29T04:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 54716,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Shymkent",
+    "nextDueMileageKm": 64716
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a8"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000032"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-09-25T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 76824,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000a9"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "date": {
+      "$date": "2026-04-10T01:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 56374,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000aa"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000009"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-10-20T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 38741,
+    "cost": 47000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Karaganda",
+    "nextDueMileageKm": 48741
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000ab"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000021"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-07-14T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 45553,
+    "cost": 39000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Karaganda",
+    "nextDueMileageKm": 55553
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000ac"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-05-16T01:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 59082,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 69082
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000ad"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "date": {
+      "$date": "2026-11-23T21:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 55285,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000ae"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003c"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "date": {
+      "$date": "2026-11-05T22:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 53697,
+    "cost": 39000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000af"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000008"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-11-07T02:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 61311,
+    "cost": 27000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b0"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000014"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-06-06T03:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 500,
+    "cost": 22000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 10500
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b1"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-03-06T19:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 28501,
+    "cost": 44000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 38501
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b2"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000016"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "date": {
+      "$date": "2026-06-04T21:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 26740,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Pavlodar",
+    "nextDueMileageKm": 36740
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b3"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-08-22T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 37111,
+    "cost": 51000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 47111
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b4"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-11-24T21:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 33424,
+    "cost": 29000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 43424
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b5"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000017"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-10-12T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 37590,
+    "cost": 28000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty",
+    "nextDueMileageKm": 47590
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b6"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-04-06T21:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 37584,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana",
+    "nextDueMileageKm": 47584
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b7"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000026"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-08-17T20:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 26715,
+    "cost": 36000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b8"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000021"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-12-12T22:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 45572,
+    "cost": 96000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Karaganda"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000b9"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-05-08T04:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 78695,
+    "cost": 26000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000ba"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000026"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-10-05T21:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 37774,
+    "cost": 79000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000bb"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-11-02T19:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 500,
+    "cost": 41000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Karaganda"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000bc"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000028"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "date": {
+      "$date": "2026-04-29T20:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 38065,
+    "cost": 21000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty",
+    "nextDueMileageKm": 48065
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000bd"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000017"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-06-18T19:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 35244,
+    "cost": 37000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000be"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-12-06T02:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 75877,
+    "cost": 47000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty",
+    "nextDueMileageKm": 85877
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000bf"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-07-07T22:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 26848,
+    "cost": 68000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c0"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-12-01T01:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 87398,
+    "cost": 33000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c1"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-11-26T00:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 5634,
+    "cost": 95000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c2"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-05-07T22:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 25429,
+    "cost": 54000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 35429
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c3"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000011"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "date": {
+      "$date": "2026-12-17T23:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 74959,
+    "cost": 24000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Oskemen",
+    "nextDueMileageKm": 84959
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c4"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-04-23T03:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 76088,
+    "cost": 42000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Almaty",
+    "nextDueMileageKm": 86088
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c5"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-07-09T02:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 65109,
+    "cost": 28000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Shymkent",
+    "nextDueMileageKm": 75109
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c6"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "date": {
+      "$date": "2026-11-20T20:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 53514,
+    "cost": 42000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Shymkent",
+    "nextDueMileageKm": 63514
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c7"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000003"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "date": {
+      "$date": "2026-06-07T01:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 8305,
+    "cost": 162000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Shymkent"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c8"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-07-10T00:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 500,
+    "cost": 19000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Karaganda",
+    "nextDueMileageKm": 10500
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000c9"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-11-20T00:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 17679,
+    "cost": 52000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Kostanay",
+    "nextDueMileageKm": 27679
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000ca"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001a"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000e"
+    },
+    "date": {
+      "$date": "2026-09-17T22:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 42436,
+    "cost": 38000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Aktau"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000cb"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100001f"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "date": {
+      "$date": "2026-03-24T02:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 68312,
+    "cost": 18000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Karaganda",
+    "nextDueMileageKm": 78312
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000cc"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000033"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-09-10T21:00:00Z"
+    },
+    "type": "inspection",
+    "status": "completed",
+    "description": "Scheduled multi-point safety inspection",
+    "mileageKm": 17530,
+    "cost": 22000,
+    "currency": "KZT",
+    "performedBy": "City Motors Maintenance Almaty",
+    "nextDueMileageKm": 27530
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000cd"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100002e"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "date": {
+      "$date": "2026-05-20T19:00:00Z"
+    },
+    "type": "brake_pads",
+    "status": "completed",
+    "description": "Front/rear brake pad replacement and rotor check",
+    "mileageKm": 26998,
+    "cost": 89000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000ce"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-10-15T01:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 500,
+    "cost": 30000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Astana"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000cf"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000031"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "date": {
+      "$date": "2026-11-27T01:00:00Z"
+    },
+    "type": "tire_swap",
+    "status": "completed",
+    "description": "Seasonal tire change and wheel balancing",
+    "mileageKm": 44651,
+    "cost": 39000,
+    "currency": "KZT",
+    "performedBy": "Qazaq Auto Tech Almaty"
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000d0"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000026"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "date": {
+      "$date": "2026-08-30T22:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 38117,
+    "cost": 43000,
+    "currency": "KZT",
+    "performedBy": "Nomad Fleet Workshop Astana",
+    "nextDueMileageKm": 48117
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000d1"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f60100000b"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "date": {
+      "$date": "2026-07-23T21:00:00Z"
+    },
+    "type": "oil_change",
+    "status": "completed",
+    "description": "Synthetic 5W-30 oil and filter replacement",
+    "mileageKm": 42941,
+    "cost": 51000,
+    "currency": "KZT",
+    "performedBy": "PrimeDrive Service Hub Astana",
+    "nextDueMileageKm": 52941
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f6040000d2"
+    },
+    "carId": {
+      "$oid": "6760a1b2c3d4e5f601000019"
+    },
+    "branchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "date": {
+      "$date": "2026-09-17T02:00:00Z"
+    },
+    "type": "repair",
+    "status": "completed",
+    "description": "Suspension/electrical diagnostic and repair",
+    "mileageKm": 76140,
+    "cost": 116000,
+    "currency": "KZT",
+    "performedBy": "AutoCare Service Center Kostanay"
+  }
+]

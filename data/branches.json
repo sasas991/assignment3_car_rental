@@ -1,0 +1,407 @@
+[
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "code": "AST-AIR",
+    "name": "Astana Airport",
+    "city": "Astana",
+    "address": {
+      "street": "119 Kabanbay Batyr Ave",
+      "postalCode": "010014",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        71.4669,
+        51.0222
+      ]
+    },
+    "phone": "+77172702999",
+    "openingHours": "00:00-23:59",
+    "capacity": 45,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-04-02T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "code": "AST-CTR",
+    "name": "Astana Left Bank",
+    "city": "Astana",
+    "address": {
+      "street": "18 Mangilik El Ave",
+      "postalCode": "010000",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        71.4304,
+        51.1282
+      ]
+    },
+    "phone": "+77172551100",
+    "openingHours": "08:00-22:00",
+    "capacity": 35,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-04-20T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "code": "AST-RWS",
+    "name": "Astana Nurly Zhol Station",
+    "city": "Astana",
+    "address": {
+      "street": "1 Baitursynov St",
+      "postalCode": "010010",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        71.5318,
+        51.1066
+      ]
+    },
+    "phone": "+77172551102",
+    "openingHours": "07:00-23:00",
+    "capacity": 30,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-05-08T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "code": "ALM-AIR",
+    "name": "Almaty International Airport",
+    "city": "Almaty",
+    "address": {
+      "street": "2 Mailin St",
+      "postalCode": "050039",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        77.0405,
+        43.3521
+      ]
+    },
+    "phone": "+77272703333",
+    "openingHours": "00:00-23:59",
+    "capacity": 55,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-05-26T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "code": "ALM-CTR",
+    "name": "Almaty Dostyk Plaza",
+    "city": "Almaty",
+    "address": {
+      "street": "111 Dostyk Ave",
+      "postalCode": "050051",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.9562,
+        43.2335
+      ]
+    },
+    "phone": "+77272550011",
+    "openingHours": "08:00-22:00",
+    "capacity": 40,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-06-13T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "code": "ALM-ALF",
+    "name": "Almaty Al-Farabi Hub",
+    "city": "Almaty",
+    "address": {
+      "street": "77 Al-Farabi Ave",
+      "postalCode": "050040",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.9286,
+        43.2183
+      ]
+    },
+    "phone": "+77272550022",
+    "openingHours": "08:00-21:00",
+    "capacity": 30,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-07-01T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "code": "SHY-AIR",
+    "name": "Shymkent Airport",
+    "city": "Shymkent",
+    "address": {
+      "street": "1 Airport Rd",
+      "postalCode": "160000",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        69.4789,
+        42.3642
+      ]
+    },
+    "phone": "+77252450101",
+    "openingHours": "06:00-23:00",
+    "capacity": 30,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-07-19T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "code": "SHY-CTR",
+    "name": "Shymkent Tauke Khan",
+    "city": "Shymkent",
+    "address": {
+      "street": "43 Tauke Khan Ave",
+      "postalCode": "160012",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        69.5967,
+        42.3155
+      ]
+    },
+    "phone": "+77252450102",
+    "openingHours": "08:00-21:00",
+    "capacity": 25,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-06T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "code": "KRG-CTR",
+    "name": "Karaganda Bukhar Zhyrau",
+    "city": "Karaganda",
+    "address": {
+      "street": "55 Bukhar Zhyrau Ave",
+      "postalCode": "100008",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        73.095,
+        49.8064
+      ]
+    },
+    "phone": "+77212410201",
+    "openingHours": "08:00-20:00",
+    "capacity": 25,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-08-24T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "code": "AKT-AIR",
+    "name": "Aktobe Airport",
+    "city": "Aktobe",
+    "address": {
+      "street": "10 Aviagorodok St",
+      "postalCode": "030005",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        57.2067,
+        50.2458
+      ]
+    },
+    "phone": "+77132220301",
+    "openingHours": "07:00-22:00",
+    "capacity": 22,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-09-11T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "code": "ATY-AIR",
+    "name": "Atyrau Airport",
+    "city": "Atyrau",
+    "address": {
+      "street": "5 Airport Ave",
+      "postalCode": "060002",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        51.8214,
+        47.1219
+      ]
+    },
+    "phone": "+77122200401",
+    "openingHours": "06:00-23:00",
+    "capacity": 28,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-09-29T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "code": "PAV-CTR",
+    "name": "Pavlodar Satpayev",
+    "city": "Pavlodar",
+    "address": {
+      "street": "65 Satpayev St",
+      "postalCode": "140000",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        76.9458,
+        52.2873
+      ]
+    },
+    "phone": "+77182320501",
+    "openingHours": "08:00-20:00",
+    "capacity": 20,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-10-17T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "code": "UST-CTR",
+    "name": "Oskemen Independence Sq",
+    "city": "Oskemen",
+    "address": {
+      "street": "12 Kazakhstan St",
+      "postalCode": "070004",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        82.6149,
+        49.9483
+      ]
+    },
+    "phone": "+77232250601",
+    "openingHours": "08:00-20:00",
+    "capacity": 20,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-11-04T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60000000e"
+    },
+    "code": "AKU-AIR",
+    "name": "Aktau Airport",
+    "city": "Aktau",
+    "address": {
+      "street": "14 Airport Hwy",
+      "postalCode": "130000",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        51.092,
+        43.8601
+      ]
+    },
+    "phone": "+77292600701",
+    "openingHours": "07:00-23:00",
+    "capacity": 24,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-11-22T08:00:00Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "code": "KST-CTR",
+    "name": "Kostanay Al-Farabi",
+    "city": "Kostanay",
+    "address": {
+      "street": "90 Al-Farabi Ave",
+      "postalCode": "110000",
+      "country": "Kazakhstan"
+    },
+    "location": {
+      "type": "Point",
+      "coordinates": [
+        63.6354,
+        53.2144
+      ]
+    },
+    "phone": "+77142540801",
+    "openingHours": "09:00-20:00",
+    "capacity": 18,
+    "isActive": true,
+    "createdAt": {
+      "$date": "2024-12-10T08:00:00Z"
+    }
+  }
+]

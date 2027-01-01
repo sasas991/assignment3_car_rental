@@ -1,0 +1,4129 @@
+[
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000001"
+    },
+    "vin": "JTDBR32E830041289",
+    "plateNumber": "512 ABC 01",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2023,
+    "category": "sedan",
+    "dailyRate": 28000,
+    "currency": "KZT",
+    "mileageKm": 42350,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 3,
+      "maintenanceCount": 0,
+      "maintenanceCostTotal": 0
+    },
+    "recentMaintenance": []
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000002"
+    },
+    "vin": "JTD00002F4CBFPR9B",
+    "plateNumber": "854 BKA 01",
+    "make": "Kia",
+    "model": "K5",
+    "year": 2022,
+    "category": "sedan",
+    "dailyRate": 27000,
+    "currency": "KZT",
+    "mileageKm": 34062,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 7,
+      "maintenanceCount": 11,
+      "maintenanceCostTotal": 664000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000050"
+        },
+        "date": {
+          "$date": "2026-12-26T04:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 31000,
+        "mileageKm": 32402
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000048"
+        },
+        "date": {
+          "$date": "2026-12-19T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 36000,
+        "mileageKm": 29886
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000002"
+        },
+        "date": {
+          "$date": "2026-12-04T03:00:00Z"
+        },
+        "type": "repair",
+        "cost": 130000,
+        "mileageKm": 32981
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000b4"
+        },
+        "date": {
+          "$date": "2026-11-24T21:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 29000,
+        "mileageKm": 33424
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400009f"
+        },
+        "date": {
+          "$date": "2026-09-07T02:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 93000,
+        "mileageKm": 22488
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000003"
+    },
+    "vin": "JTD00003L4YUKPYGF",
+    "plateNumber": "384 ABC 17",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 20676,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000008"
+      },
+      "name": "Shymkent Tauke Khan",
+      "city": "Shymkent"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "gray"
+    },
+    "stats": {
+      "totalRentals": 5,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 235000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000057"
+        },
+        "date": {
+          "$date": "2026-09-12T22:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 33000,
+        "mileageKm": 14999
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400005d"
+        },
+        "date": {
+          "$date": "2026-09-09T19:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 40000,
+        "mileageKm": 17559
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c7"
+        },
+        "date": {
+          "$date": "2026-06-07T01:00:00Z"
+        },
+        "type": "repair",
+        "cost": 162000,
+        "mileageKm": 8305
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000004"
+    },
+    "vin": "JTD00004H1FV0NECR",
+    "plateNumber": "570 RTA 02",
+    "make": "Kia",
+    "model": "K5",
+    "year": 2020,
+    "category": "sedan",
+    "dailyRate": 27000,
+    "currency": "KZT",
+    "mileageKm": 18458,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000004"
+      },
+      "name": "Almaty International Airport",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 5,
+      "maintenanceCount": 10,
+      "maintenanceCostTotal": 661000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000a6"
+        },
+        "date": {
+          "$date": "2026-12-21T20:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 72000,
+        "mileageKm": 6531
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000014"
+        },
+        "date": {
+          "$date": "2026-12-02T04:00:00Z"
+        },
+        "type": "repair",
+        "cost": 172000,
+        "mileageKm": 9083
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400001f"
+        },
+        "date": {
+          "$date": "2026-11-14T01:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 80000,
+        "mileageKm": 7926
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000a3"
+        },
+        "date": {
+          "$date": "2026-11-10T03:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 28000,
+        "mileageKm": 14893
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000078"
+        },
+        "date": {
+          "$date": "2026-09-01T20:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 86000,
+        "mileageKm": 12755
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000005"
+    },
+    "vin": "JTD00005L0ZPUELSL",
+    "plateNumber": "954 HNP 06",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 57735,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000b"
+      },
+      "name": "Atyrau Airport",
+      "city": "Atyrau"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "gray"
+    },
+    "stats": {
+      "totalRentals": 4,
+      "maintenanceCount": 4,
+      "maintenanceCostTotal": 359000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000034"
+        },
+        "date": {
+          "$date": "2026-09-08T19:00:00Z"
+        },
+        "type": "repair",
+        "cost": 164000,
+        "mileageKm": 55540
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000035"
+        },
+        "date": {
+          "$date": "2026-06-19T19:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 42855
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000062"
+        },
+        "date": {
+          "$date": "2026-04-23T01:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 84000,
+        "mileageKm": 49778
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000010"
+        },
+        "date": {
+          "$date": "2026-03-07T04:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 90000,
+        "mileageKm": 55132
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000006"
+    },
+    "vin": "JTD00006RCX2UEPXP",
+    "plateNumber": "432 ABC 16",
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2022,
+    "category": "economy",
+    "dailyRate": 19500,
+    "currency": "KZT",
+    "mileageKm": 73435,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000d"
+      },
+      "name": "Oskemen Independence Sq",
+      "city": "Oskemen"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 1.8,
+      "color": "pearl"
+    },
+    "stats": {
+      "totalRentals": 7,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 150000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000099"
+        },
+        "date": {
+          "$date": "2026-10-17T04:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 20000,
+        "mileageKm": 64746
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000005"
+        },
+        "date": {
+          "$date": "2026-05-04T03:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 80000,
+        "mileageKm": 68150
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400003b"
+        },
+        "date": {
+          "$date": "2026-03-12T00:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 50000,
+        "mileageKm": 72928
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000007"
+    },
+    "vin": "JTD00007T420RJ98F",
+    "plateNumber": "352 RTA 16",
+    "make": "Chevrolet",
+    "model": "Cobalt",
+    "year": 2022,
+    "category": "economy",
+    "dailyRate": 14500,
+    "currency": "KZT",
+    "mileageKm": 22371,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000d"
+      },
+      "name": "Oskemen Independence Sq",
+      "city": "Oskemen"
+    },
+    "specs": {
+      "transmission": "manual",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.5,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 4,
+      "maintenanceCostTotal": 148000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000015"
+        },
+        "date": {
+          "$date": "2026-12-14T01:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 49000,
+        "mileageKm": 10666
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400006e"
+        },
+        "date": {
+          "$date": "2026-12-08T23:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 37000,
+        "mileageKm": 19300
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400001e"
+        },
+        "date": {
+          "$date": "2026-11-19T02:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 34000,
+        "mileageKm": 14554
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400003a"
+        },
+        "date": {
+          "$date": "2026-05-23T01:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 28000,
+        "mileageKm": 14937
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000008"
+    },
+    "vin": "JTD000086TAHUYHV4",
+    "plateNumber": "494 KST 01",
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 19500,
+    "currency": "KZT",
+    "mileageKm": 67470,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000002"
+      },
+      "name": "Astana Left Bank",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 1.8,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 59000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000af"
+        },
+        "date": {
+          "$date": "2026-11-07T02:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 27000,
+        "mileageKm": 61311
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000070"
+        },
+        "date": {
+          "$date": "2026-03-07T01:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 32000,
+        "mileageKm": 62020
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000009"
+    },
+    "vin": "JTD000099GW9NK0LA",
+    "plateNumber": "880 CDM 09",
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2025,
+    "category": "suv",
+    "dailyRate": 35000,
+    "currency": "KZT",
+    "mileageKm": 50487,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000009"
+      },
+      "name": "Karaganda Bukhar Zhyrau",
+      "city": "Karaganda"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 5,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 88000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400005f"
+        },
+        "date": {
+          "$date": "2026-11-29T00:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 20000,
+        "mileageKm": 48467
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000aa"
+        },
+        "date": {
+          "$date": "2026-10-20T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 47000,
+        "mileageKm": 38741
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000091"
+        },
+        "date": {
+          "$date": "2026-08-03T22:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 42228
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100000a"
+    },
+    "vin": "JTD00010SDSFF8EJJ",
+    "plateNumber": "926 FMR 01",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2025,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 70296,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "pearl"
+    },
+    "stats": {
+      "totalRentals": 17,
+      "maintenanceCount": 9,
+      "maintenanceCostTotal": 507000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400003c"
+        },
+        "date": {
+          "$date": "2026-12-09T22:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 22000,
+        "mileageKm": 67613
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000074"
+        },
+        "date": {
+          "$date": "2026-11-15T03:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 78000,
+        "mileageKm": 55385
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400007c"
+        },
+        "date": {
+          "$date": "2026-10-04T19:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 40000,
+        "mileageKm": 58434
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000039"
+        },
+        "date": {
+          "$date": "2026-09-17T19:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 48000,
+        "mileageKm": 67173
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000007"
+        },
+        "date": {
+          "$date": "2026-07-12T23:00:00Z"
+        },
+        "type": "repair",
+        "cost": 139000,
+        "mileageKm": 62109
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100000b"
+    },
+    "vin": "JTD00011NW2055HSR",
+    "plateNumber": "316 RTA 01",
+    "make": "Chevrolet",
+    "model": "Cobalt",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 14500,
+    "currency": "KZT",
+    "mileageKm": 52313,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000002"
+      },
+      "name": "Astana Left Bank",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "manual",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.5,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 51000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000d1"
+        },
+        "date": {
+          "$date": "2026-07-23T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 51000,
+        "mileageKm": 42941
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100000c"
+    },
+    "vin": "JTD00012RECYE9SU8",
+    "plateNumber": "824 ABC 02",
+    "make": "Kia",
+    "model": "Rio",
+    "year": 2020,
+    "category": "economy",
+    "dailyRate": 17000,
+    "currency": "KZT",
+    "mileageKm": 78678,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000006"
+      },
+      "name": "Almaty Al-Farabi Hub",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 4,
+      "maintenanceCount": 0,
+      "maintenanceCostTotal": 0
+    },
+    "recentMaintenance": []
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100000d"
+    },
+    "vin": "JTD000133NGG4Z436",
+    "plateNumber": "903 MNA 12",
+    "make": "Kia",
+    "model": "Rio",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 17000,
+    "currency": "KZT",
+    "mileageKm": 15100,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000e"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000e"
+      },
+      "name": "Aktau Airport",
+      "city": "Aktau"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "pearl"
+    },
+    "stats": {
+      "totalRentals": 4,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 80000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000017"
+        },
+        "date": {
+          "$date": "2026-10-19T01:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 53000,
+        "mileageKm": 8599
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400000c"
+        },
+        "date": {
+          "$date": "2026-05-22T22:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 27000,
+        "mileageKm": 2001
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100000e"
+    },
+    "vin": "JTD00014SNN5J4MU6",
+    "plateNumber": "447 BKA 10",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2023,
+    "category": "sedan",
+    "dailyRate": 28000,
+    "currency": "KZT",
+    "mileageKm": 17880,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000f"
+      },
+      "name": "Kostanay Al-Farabi",
+      "city": "Kostanay"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 11,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 216000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000064"
+        },
+        "date": {
+          "$date": "2026-10-13T19:00:00Z"
+        },
+        "type": "repair",
+        "cost": 81000,
+        "mileageKm": 10836
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400005b"
+        },
+        "date": {
+          "$date": "2026-09-04T03:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 43000,
+        "mileageKm": 5593
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400004b"
+        },
+        "date": {
+          "$date": "2026-05-24T23:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 92000,
+        "mileageKm": 3985
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100000f"
+    },
+    "vin": "JTD00015FSL387P2D",
+    "plateNumber": "653 ABC 06",
+    "make": "Kia",
+    "model": "Rio",
+    "year": 2021,
+    "category": "economy",
+    "dailyRate": 17000,
+    "currency": "KZT",
+    "mileageKm": 57672,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000b"
+      },
+      "name": "Atyrau Airport",
+      "city": "Atyrau"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 216000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000068"
+        },
+        "date": {
+          "$date": "2026-12-20T21:00:00Z"
+        },
+        "type": "repair",
+        "cost": 168000,
+        "mileageKm": 52478
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400000b"
+        },
+        "date": {
+          "$date": "2026-10-08T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 48000,
+        "mileageKm": 56390
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000010"
+    },
+    "vin": "JTD000168KNVPDDXD",
+    "plateNumber": "392 KST 02",
+    "make": "BMW",
+    "model": "530i",
+    "year": 2024,
+    "category": "luxury",
+    "dailyRate": 60000,
+    "currency": "KZT",
+    "mileageKm": 84569,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000004"
+      },
+      "name": "Almaty International Airport",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 3,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 50000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000001"
+        },
+        "date": {
+          "$date": "2026-07-08T20:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 50000,
+        "mileageKm": 83538
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000011"
+    },
+    "vin": "JTD00017MEES2HSCF",
+    "plateNumber": "620 BKA 16",
+    "make": "Kia",
+    "model": "Rio",
+    "year": 2021,
+    "category": "economy",
+    "dailyRate": 17000,
+    "currency": "KZT",
+    "mileageKm": 84503,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000d"
+      },
+      "name": "Oskemen Independence Sq",
+      "city": "Oskemen"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "gray"
+    },
+    "stats": {
+      "totalRentals": 5,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 53000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c3"
+        },
+        "date": {
+          "$date": "2026-12-17T23:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 24000,
+        "mileageKm": 74959
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000030"
+        },
+        "date": {
+          "$date": "2026-05-07T01:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 29000,
+        "mileageKm": 74658
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000012"
+    },
+    "vin": "JTD00018T2JW6XEA6",
+    "plateNumber": "421 EKN 02",
+    "make": "Kia",
+    "model": "K5",
+    "year": 2024,
+    "category": "sedan",
+    "dailyRate": 27000,
+    "currency": "KZT",
+    "mileageKm": 81792,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000004"
+      },
+      "name": "Almaty International Airport",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 18,
+      "maintenanceCount": 13,
+      "maintenanceCostTotal": 760000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000be"
+        },
+        "date": {
+          "$date": "2026-12-06T02:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 47000,
+        "mileageKm": 75877
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000088"
+        },
+        "date": {
+          "$date": "2026-11-30T23:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 25000,
+        "mileageKm": 79169
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000075"
+        },
+        "date": {
+          "$date": "2026-11-04T02:00:00Z"
+        },
+        "type": "repair",
+        "cost": 116000,
+        "mileageKm": 79757
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000026"
+        },
+        "date": {
+          "$date": "2026-11-01T19:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 41000,
+        "mileageKm": 71897
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000095"
+        },
+        "date": {
+          "$date": "2026-10-20T23:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 70000,
+        "mileageKm": 80726
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000013"
+    },
+    "vin": "JTD00019S0VL5WAWG",
+    "plateNumber": "457 BKA 01",
+    "make": "Hyundai",
+    "model": "Sonata",
+    "year": 2022,
+    "category": "sedan",
+    "dailyRate": 26000,
+    "currency": "KZT",
+    "mileageKm": 42664,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 0,
+      "maintenanceCount": 0,
+      "maintenanceCostTotal": 0
+    },
+    "recentMaintenance": []
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000014"
+    },
+    "vin": "JTD00020YPT98TDF4",
+    "plateNumber": "719 EKN 01",
+    "make": "Kia",
+    "model": "Rio",
+    "year": 2022,
+    "category": "economy",
+    "dailyRate": 17000,
+    "currency": "KZT",
+    "mileageKm": 13778,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 0,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 90000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000040"
+        },
+        "date": {
+          "$date": "2026-12-01T03:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 47000,
+        "mileageKm": 4819
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000b0"
+        },
+        "date": {
+          "$date": "2026-06-06T03:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 22000,
+        "mileageKm": 500
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000046"
+        },
+        "date": {
+          "$date": "2026-06-05T03:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 500
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000015"
+    },
+    "vin": "JTD000214AHEKC0K4",
+    "plateNumber": "859 MNA 04",
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2022,
+    "category": "economy",
+    "dailyRate": 19500,
+    "currency": "KZT",
+    "mileageKm": 13482,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000a"
+      },
+      "name": "Aktobe Airport",
+      "city": "Aktobe"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 1.8,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 40000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000072"
+        },
+        "date": {
+          "$date": "2026-04-04T03:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 40000,
+        "mileageKm": 1653
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000016"
+    },
+    "vin": "JTD00022SGZ3KSLM3",
+    "plateNumber": "466 EKN 14",
+    "make": "Hyundai",
+    "model": "Tucson",
+    "year": 2025,
+    "category": "suv",
+    "dailyRate": 32000,
+    "currency": "KZT",
+    "mileageKm": 31509,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000c"
+      },
+      "name": "Pavlodar Satpayev",
+      "city": "Pavlodar"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 10,
+      "maintenanceCount": 6,
+      "maintenanceCostTotal": 167000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400005e"
+        },
+        "date": {
+          "$date": "2026-09-20T23:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 34000,
+        "mileageKm": 27996
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000033"
+        },
+        "date": {
+          "$date": "2026-08-23T01:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 19000,
+        "mileageKm": 30921
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000089"
+        },
+        "date": {
+          "$date": "2026-08-05T23:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 37000,
+        "mileageKm": 26262
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400009a"
+        },
+        "date": {
+          "$date": "2026-07-08T02:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 28000,
+        "mileageKm": 27740
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000096"
+        },
+        "date": {
+          "$date": "2026-06-30T04:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 23000,
+        "mileageKm": 26531
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000017"
+    },
+    "vin": "JTD00023ULG1C7RN6",
+    "plateNumber": "984 EKN 02",
+    "make": "BMW",
+    "model": "530i",
+    "year": 2024,
+    "category": "luxury",
+    "dailyRate": 60000,
+    "currency": "KZT",
+    "mileageKm": 48001,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000004"
+      },
+      "name": "Almaty International Airport",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 10,
+      "maintenanceCount": 5,
+      "maintenanceCostTotal": 174000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000b5"
+        },
+        "date": {
+          "$date": "2026-10-12T00:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 28000,
+        "mileageKm": 37590
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000bd"
+        },
+        "date": {
+          "$date": "2026-06-18T19:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 37000,
+        "mileageKm": 35244
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000016"
+        },
+        "date": {
+          "$date": "2026-06-16T22:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 48000,
+        "mileageKm": 40671
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400002e"
+        },
+        "date": {
+          "$date": "2026-04-02T04:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 38000,
+        "mileageKm": 39097
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400006b"
+        },
+        "date": {
+          "$date": "2026-04-02T04:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 23000,
+        "mileageKm": 40824
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000018"
+    },
+    "vin": "JTD00024UEUZ92YBH",
+    "plateNumber": "508 HNP 06",
+    "make": "Kia",
+    "model": "K5",
+    "year": 2024,
+    "category": "sedan",
+    "dailyRate": 27000,
+    "currency": "KZT",
+    "mileageKm": 31405,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000b"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000b"
+      },
+      "name": "Atyrau Airport",
+      "city": "Atyrau"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 5,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 32000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400008e"
+        },
+        "date": {
+          "$date": "2026-03-14T02:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 32000,
+        "mileageKm": 28158
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000019"
+    },
+    "vin": "JTD0002549H1NTC4A",
+    "plateNumber": "453 HNP 10",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2023,
+    "category": "sedan",
+    "dailyRate": 28000,
+    "currency": "KZT",
+    "mileageKm": 78575,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000f"
+      },
+      "name": "Kostanay Al-Farabi",
+      "city": "Kostanay"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 4,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 235000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000d2"
+        },
+        "date": {
+          "$date": "2026-09-17T02:00:00Z"
+        },
+        "type": "repair",
+        "cost": 116000,
+        "mileageKm": 76140
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400001b"
+        },
+        "date": {
+          "$date": "2026-06-15T23:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 72000,
+        "mileageKm": 75331
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000003"
+        },
+        "date": {
+          "$date": "2026-05-14T19:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 47000,
+        "mileageKm": 73256
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100001a"
+    },
+    "vin": "JTD00026YXHW9W3X2",
+    "plateNumber": "541 BKA 12",
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2022,
+    "category": "suv",
+    "dailyRate": 35000,
+    "currency": "KZT",
+    "mileageKm": 46752,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000e"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000e"
+      },
+      "name": "Aktau Airport",
+      "city": "Aktau"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "pearl"
+    },
+    "stats": {
+      "totalRentals": 4,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 38000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000ca"
+        },
+        "date": {
+          "$date": "2026-09-17T22:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 38000,
+        "mileageKm": 42436
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100001b"
+    },
+    "vin": "JTD00027W2AWVP4X6",
+    "plateNumber": "866 CDM 01",
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 19500,
+    "currency": "KZT",
+    "mileageKm": 65954,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000002"
+      },
+      "name": "Astana Left Bank",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 1.8,
+      "color": "gray"
+    },
+    "stats": {
+      "totalRentals": 3,
+      "maintenanceCount": 4,
+      "maintenanceCostTotal": 140000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000060"
+        },
+        "date": {
+          "$date": "2026-07-07T01:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 45000,
+        "mileageKm": 55865
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000ac"
+        },
+        "date": {
+          "$date": "2026-05-16T01:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 27000,
+        "mileageKm": 59082
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000047"
+        },
+        "date": {
+          "$date": "2026-03-30T02:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 27000,
+        "mileageKm": 61937
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000011"
+        },
+        "date": {
+          "$date": "2026-03-08T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 41000,
+        "mileageKm": 62385
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100001c"
+    },
+    "vin": "JTD00028FV9YFSWRN",
+    "plateNumber": "853 CDM 02",
+    "make": "Hyundai",
+    "model": "Tucson",
+    "year": 2025,
+    "category": "suv",
+    "dailyRate": 32000,
+    "currency": "KZT",
+    "mileageKm": 11201,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000005"
+      },
+      "name": "Almaty Dostyk Plaza",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 0,
+      "maintenanceCostTotal": 0
+    },
+    "recentMaintenance": []
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100001d"
+    },
+    "vin": "JTD00029N182SKAG4",
+    "plateNumber": "566 KST 10",
+    "make": "Kia",
+    "model": "Rio",
+    "year": 2024,
+    "category": "economy",
+    "dailyRate": 17000,
+    "currency": "KZT",
+    "mileageKm": 31053,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000f"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000f"
+      },
+      "name": "Kostanay Al-Farabi",
+      "city": "Kostanay"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 8,
+      "maintenanceCount": 7,
+      "maintenanceCostTotal": 566000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c9"
+        },
+        "date": {
+          "$date": "2026-11-20T00:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 52000,
+        "mileageKm": 17679
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000066"
+        },
+        "date": {
+          "$date": "2026-11-08T21:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 81000,
+        "mileageKm": 26913
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000006"
+        },
+        "date": {
+          "$date": "2026-10-16T19:00:00Z"
+        },
+        "type": "repair",
+        "cost": 114000,
+        "mileageKm": 24899
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400002d"
+        },
+        "date": {
+          "$date": "2026-05-21T04:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 44000,
+        "mileageKm": 17790
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000043"
+        },
+        "date": {
+          "$date": "2026-05-19T01:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 70000,
+        "mileageKm": 30269
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100001e"
+    },
+    "vin": "JTD000306J6X5945L",
+    "plateNumber": "968 BKA 17",
+    "make": "Chevrolet",
+    "model": "Cobalt",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 14500,
+    "currency": "KZT",
+    "mileageKm": 70216,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000008"
+      },
+      "name": "Shymkent Tauke Khan",
+      "city": "Shymkent"
+    },
+    "specs": {
+      "transmission": "manual",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.5,
+      "color": "pearl"
+    },
+    "stats": {
+      "totalRentals": 3,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 143000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000055"
+        },
+        "date": {
+          "$date": "2026-09-14T00:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 27000,
+        "mileageKm": 66843
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c5"
+        },
+        "date": {
+          "$date": "2026-07-09T02:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 28000,
+        "mileageKm": 65109
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400009b"
+        },
+        "date": {
+          "$date": "2026-03-17T19:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 88000,
+        "mileageKm": 56395
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100001f"
+    },
+    "vin": "JTD000318SU5EVSUY",
+    "plateNumber": "896 RTA 09",
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2022,
+    "category": "suv",
+    "dailyRate": 33000,
+    "currency": "KZT",
+    "mileageKm": 78798,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000009"
+      },
+      "name": "Karaganda Bukhar Zhyrau",
+      "city": "Karaganda"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "diesel",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 18000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000cb"
+        },
+        "date": {
+          "$date": "2026-03-24T02:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 18000,
+        "mileageKm": 68312
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000020"
+    },
+    "vin": "JTD0003233Y63DP31",
+    "plateNumber": "319 BKA 01",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2022,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 10560,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000002"
+      },
+      "name": "Astana Left Bank",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 12,
+      "maintenanceCount": 7,
+      "maintenanceCostTotal": 295000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400000d"
+        },
+        "date": {
+          "$date": "2026-11-19T19:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 51000,
+        "mileageKm": 8487
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000087"
+        },
+        "date": {
+          "$date": "2026-11-14T20:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 38000,
+        "mileageKm": 7175
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000ce"
+        },
+        "date": {
+          "$date": "2026-10-15T01:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 30000,
+        "mileageKm": 500
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000052"
+        },
+        "date": {
+          "$date": "2026-09-30T19:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 26000,
+        "mileageKm": 591
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000031"
+        },
+        "date": {
+          "$date": "2026-09-27T23:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 27000,
+        "mileageKm": 10187
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000021"
+    },
+    "vin": "JTD0003313R8RU48B",
+    "plateNumber": "460 FMR 09",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2020,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 52057,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000009"
+      },
+      "name": "Karaganda Bukhar Zhyrau",
+      "city": "Karaganda"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "gray"
+    },
+    "stats": {
+      "totalRentals": 7,
+      "maintenanceCount": 4,
+      "maintenanceCostTotal": 221000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000b8"
+        },
+        "date": {
+          "$date": "2026-12-12T22:00:00Z"
+        },
+        "type": "repair",
+        "cost": 96000,
+        "mileageKm": 45572
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000ab"
+        },
+        "date": {
+          "$date": "2026-07-14T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 39000,
+        "mileageKm": 45553
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000067"
+        },
+        "date": {
+          "$date": "2026-06-04T01:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 39000,
+        "mileageKm": 45985
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000054"
+        },
+        "date": {
+          "$date": "2026-04-02T03:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 47000,
+        "mileageKm": 37723
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000022"
+    },
+    "vin": "JTD00034B2BF4J6MD",
+    "plateNumber": "230 ZKA 04",
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2024,
+    "category": "suv",
+    "dailyRate": 35000,
+    "currency": "KZT",
+    "mileageKm": 57689,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000a"
+      },
+      "name": "Aktobe Airport",
+      "city": "Aktobe"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 3,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 40000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400007f"
+        },
+        "date": {
+          "$date": "2026-07-19T23:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 40000,
+        "mileageKm": 51380
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000023"
+    },
+    "vin": "JTD00035TF7BDZREC",
+    "plateNumber": "384 KST 02",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2025,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 40411,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000005"
+      },
+      "name": "Almaty Dostyk Plaza",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 0,
+      "maintenanceCostTotal": 0
+    },
+    "recentMaintenance": []
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000024"
+    },
+    "vin": "JTD00036P6T0LHLWG",
+    "plateNumber": "785 BKA 01",
+    "make": "Hyundai",
+    "model": "Sonata",
+    "year": 2021,
+    "category": "sedan",
+    "dailyRate": 26000,
+    "currency": "KZT",
+    "mileageKm": 11365,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 15,
+      "maintenanceCount": 11,
+      "maintenanceCostTotal": 441000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400001d"
+        },
+        "date": {
+          "$date": "2026-12-09T19:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 51000,
+        "mileageKm": 500
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c1"
+        },
+        "date": {
+          "$date": "2026-11-26T00:00:00Z"
+        },
+        "type": "repair",
+        "cost": 95000,
+        "mileageKm": 5634
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400000e"
+        },
+        "date": {
+          "$date": "2026-11-09T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 41000,
+        "mileageKm": 6119
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000009"
+        },
+        "date": {
+          "$date": "2026-11-06T22:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 39000,
+        "mileageKm": 5826
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400001c"
+        },
+        "date": {
+          "$date": "2026-08-29T20:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 22000,
+        "mileageKm": 4434
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000025"
+    },
+    "vin": "JTD00037ESGWHCZ40",
+    "plateNumber": "832 EKN 02",
+    "make": "Lexus",
+    "model": "ES 250",
+    "year": 2023,
+    "category": "luxury",
+    "dailyRate": 52000,
+    "currency": "KZT",
+    "mileageKm": 74317,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000006"
+      },
+      "name": "Almaty Al-Farabi Hub",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 3,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 85000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000097"
+        },
+        "date": {
+          "$date": "2026-09-21T02:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 38000,
+        "mileageKm": 64307
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000086"
+        },
+        "date": {
+          "$date": "2026-09-07T00:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 73748
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000045"
+        },
+        "date": {
+          "$date": "2026-05-13T04:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 26000,
+        "mileageKm": 68559
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000026"
+    },
+    "vin": "JTD000386K4MU764U",
+    "plateNumber": "543 HNP 01",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 40177,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 11,
+      "maintenanceCount": 6,
+      "maintenanceCostTotal": 357000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000ba"
+        },
+        "date": {
+          "$date": "2026-10-05T21:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 79000,
+        "mileageKm": 37774
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000027"
+        },
+        "date": {
+          "$date": "2026-10-01T00:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 33000,
+        "mileageKm": 32033
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000d0"
+        },
+        "date": {
+          "$date": "2026-08-30T22:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 43000,
+        "mileageKm": 38117
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000b7"
+        },
+        "date": {
+          "$date": "2026-08-17T20:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 36000,
+        "mileageKm": 26715
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000083"
+        },
+        "date": {
+          "$date": "2026-05-16T23:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 88000,
+        "mileageKm": 38137
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000027"
+    },
+    "vin": "JTD000391YB8XM8PZ",
+    "plateNumber": "575 ZKA 01",
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2022,
+    "category": "suv",
+    "dailyRate": 33000,
+    "currency": "KZT",
+    "mileageKm": 52608,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "diesel",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 37000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000073"
+        },
+        "date": {
+          "$date": "2026-08-01T21:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 37000,
+        "mileageKm": 39303
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000028"
+    },
+    "vin": "JTD00040FS38S785B",
+    "plateNumber": "629 EKN 02",
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2023,
+    "category": "suv",
+    "dailyRate": 33000,
+    "currency": "KZT",
+    "mileageKm": 46566,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000006"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000006"
+      },
+      "name": "Almaty Al-Farabi Hub",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "diesel",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 3,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 48000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000bc"
+        },
+        "date": {
+          "$date": "2026-04-29T20:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 38065
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000020"
+        },
+        "date": {
+          "$date": "2026-03-08T00:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 27000,
+        "mileageKm": 40738
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000029"
+    },
+    "vin": "JTD00041Z4YZ6UWTR",
+    "plateNumber": "584 RTA 17",
+    "make": "Kia",
+    "model": "K5",
+    "year": 2023,
+    "category": "sedan",
+    "dailyRate": 27000,
+    "currency": "KZT",
+    "mileageKm": 33242,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000008"
+      },
+      "name": "Shymkent Tauke Khan",
+      "city": "Shymkent"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 59000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000a0"
+        },
+        "date": {
+          "$date": "2026-09-13T02:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 38000,
+        "mileageKm": 26082
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000037"
+        },
+        "date": {
+          "$date": "2026-07-17T00:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 20251
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100002a"
+    },
+    "vin": "JTD000427UVGNVR0M",
+    "plateNumber": "296 EKN 09",
+    "make": "Mercedes-Benz",
+    "model": "E 200",
+    "year": 2024,
+    "category": "luxury",
+    "dailyRate": 62000,
+    "currency": "KZT",
+    "mileageKm": 9854,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000009"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000009"
+      },
+      "name": "Karaganda Bukhar Zhyrau",
+      "city": "Karaganda"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 6,
+      "maintenanceCount": 8,
+      "maintenanceCostTotal": 300000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000053"
+        },
+        "date": {
+          "$date": "2026-11-14T00:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 24000,
+        "mileageKm": 2793
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000bb"
+        },
+        "date": {
+          "$date": "2026-11-02T19:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 41000,
+        "mileageKm": 500
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400006f"
+        },
+        "date": {
+          "$date": "2026-09-16T02:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 36000,
+        "mileageKm": 5745
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400005a"
+        },
+        "date": {
+          "$date": "2026-07-15T22:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 500
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c8"
+        },
+        "date": {
+          "$date": "2026-07-10T00:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 19000,
+        "mileageKm": 500
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100002b"
+    },
+    "vin": "JTD000438GAV775YM",
+    "plateNumber": "399 CDM 01",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2021,
+    "category": "sedan",
+    "dailyRate": 28000,
+    "currency": "KZT",
+    "mileageKm": 41092,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000002"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000002"
+      },
+      "name": "Astana Left Bank",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 12,
+      "maintenanceCount": 12,
+      "maintenanceCostTotal": 500000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000090"
+        },
+        "date": {
+          "$date": "2026-12-28T02:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 44000,
+        "mileageKm": 35975
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400002b"
+        },
+        "date": {
+          "$date": "2026-10-04T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 48000,
+        "mileageKm": 33090
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000b3"
+        },
+        "date": {
+          "$date": "2026-08-22T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 51000,
+        "mileageKm": 37111
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000094"
+        },
+        "date": {
+          "$date": "2026-08-19T02:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 54000,
+        "mileageKm": 39934
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000081"
+        },
+        "date": {
+          "$date": "2026-07-19T02:00:00Z"
+        },
+        "type": "repair",
+        "cost": 81000,
+        "mileageKm": 28793
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100002c"
+    },
+    "vin": "JTD00044DKKWFSH3R",
+    "plateNumber": "175 ZKA 02",
+    "make": "Hyundai",
+    "model": "Tucson",
+    "year": 2023,
+    "category": "suv",
+    "dailyRate": 32000,
+    "currency": "KZT",
+    "mileageKm": 57856,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000005"
+      },
+      "name": "Almaty Dostyk Plaza",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 8,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 56000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000a2"
+        },
+        "date": {
+          "$date": "2026-11-28T21:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 29000,
+        "mileageKm": 53511
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000061"
+        },
+        "date": {
+          "$date": "2026-10-02T19:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 27000,
+        "mileageKm": 43648
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100002d"
+    },
+    "vin": "JTD00045DGPPTFLSM",
+    "plateNumber": "412 ZKA 02",
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2025,
+    "category": "suv",
+    "dailyRate": 33000,
+    "currency": "KZT",
+    "mileageKm": 17838,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000005"
+      },
+      "name": "Almaty Dostyk Plaza",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "diesel",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 91000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000028"
+        },
+        "date": {
+          "$date": "2026-07-07T03:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 70000,
+        "mileageKm": 7881
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000056"
+        },
+        "date": {
+          "$date": "2026-04-30T21:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 21000,
+        "mileageKm": 15021
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100002e"
+    },
+    "vin": "JTD00046VV6ERTN4H",
+    "plateNumber": "133 EKN 02",
+    "make": "Toyota",
+    "model": "Corolla",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 19500,
+    "currency": "KZT",
+    "mileageKm": 37466,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000004"
+      },
+      "name": "Almaty International Airport",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 1.8,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 206000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000058"
+        },
+        "date": {
+          "$date": "2026-12-07T03:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 19000,
+        "mileageKm": 28462
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400008b"
+        },
+        "date": {
+          "$date": "2026-05-25T22:00:00Z"
+        },
+        "type": "repair",
+        "cost": 98000,
+        "mileageKm": 23577
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000cd"
+        },
+        "date": {
+          "$date": "2026-05-20T19:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 89000,
+        "mileageKm": 26998
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100002f"
+    },
+    "vin": "JTD00047V5H6W2U98",
+    "plateNumber": "269 FMR 16",
+    "make": "Hyundai",
+    "model": "Tucson",
+    "year": 2021,
+    "category": "suv",
+    "dailyRate": 32000,
+    "currency": "KZT",
+    "mileageKm": 18543,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000d"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000d"
+      },
+      "name": "Oskemen Independence Sq",
+      "city": "Oskemen"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "gray"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 147000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400009d"
+        },
+        "date": {
+          "$date": "2026-04-27T23:00:00Z"
+        },
+        "type": "repair",
+        "cost": 121000,
+        "mileageKm": 7021
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000004"
+        },
+        "date": {
+          "$date": "2026-03-31T03:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 26000,
+        "mileageKm": 9041
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000030"
+    },
+    "vin": "JTD00048RBUCM75UM",
+    "plateNumber": "126 BKA 14",
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2023,
+    "category": "suv",
+    "dailyRate": 35000,
+    "currency": "KZT",
+    "mileageKm": 65132,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000c"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000c"
+      },
+      "name": "Pavlodar Satpayev",
+      "city": "Pavlodar"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "dark_blue"
+    },
+    "stats": {
+      "totalRentals": 6,
+      "maintenanceCount": 5,
+      "maintenanceCostTotal": 175000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000032"
+        },
+        "date": {
+          "$date": "2026-11-08T20:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 38000,
+        "mileageKm": 53701
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400004a"
+        },
+        "date": {
+          "$date": "2026-11-05T03:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 51000,
+        "mileageKm": 55184
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000018"
+        },
+        "date": {
+          "$date": "2026-10-26T02:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 35000,
+        "mileageKm": 63757
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400007a"
+        },
+        "date": {
+          "$date": "2026-07-26T19:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 29000,
+        "mileageKm": 50215
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000029"
+        },
+        "date": {
+          "$date": "2026-05-31T22:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 22000,
+        "mileageKm": 54108
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000031"
+    },
+    "vin": "JTD00049GLY38V2C6",
+    "plateNumber": "441 HNP 02",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2023,
+    "category": "sedan",
+    "dailyRate": 28000,
+    "currency": "KZT",
+    "mileageKm": 49224,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000005"
+      },
+      "name": "Almaty Dostyk Plaza",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 137000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000cf"
+        },
+        "date": {
+          "$date": "2026-11-27T01:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 39000,
+        "mileageKm": 44651
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400003e"
+        },
+        "date": {
+          "$date": "2026-11-23T20:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 72000,
+        "mileageKm": 48970
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400009c"
+        },
+        "date": {
+          "$date": "2026-10-31T22:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 26000,
+        "mileageKm": 47773
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000032"
+    },
+    "vin": "JTD0005063DN085DP",
+    "plateNumber": "944 ABC 01",
+    "make": "Hyundai",
+    "model": "Tucson",
+    "year": 2025,
+    "category": "suv",
+    "dailyRate": 32000,
+    "currency": "KZT",
+    "mileageKm": 79987,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 29000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000a8"
+        },
+        "date": {
+          "$date": "2026-09-25T21:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 29000,
+        "mileageKm": 76824
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000033"
+    },
+    "vin": "JTD00051SLWA3FRH6",
+    "plateNumber": "129 ZKA 02",
+    "make": "Kia",
+    "model": "Sportage",
+    "year": 2023,
+    "category": "suv",
+    "dailyRate": 33000,
+    "currency": "KZT",
+    "mileageKm": 28181,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000004"
+      },
+      "name": "Almaty International Airport",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "diesel",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "white"
+    },
+    "stats": {
+      "totalRentals": 4,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 133000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000cc"
+        },
+        "date": {
+          "$date": "2026-09-10T21:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 22000,
+        "mileageKm": 17530
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400005c"
+        },
+        "date": {
+          "$date": "2026-09-08T03:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 40000,
+        "mileageKm": 18395
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400001a"
+        },
+        "date": {
+          "$date": "2026-05-25T19:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 71000,
+        "mileageKm": 20537
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000034"
+    },
+    "vin": "JTD000527S6K1N9JE",
+    "plateNumber": "954 MNA 17",
+    "make": "Chevrolet",
+    "model": "Cobalt",
+    "year": 2022,
+    "category": "economy",
+    "dailyRate": 14500,
+    "currency": "KZT",
+    "mileageKm": 62387,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000008"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000008"
+      },
+      "name": "Shymkent Tauke Khan",
+      "city": "Shymkent"
+    },
+    "specs": {
+      "transmission": "manual",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.5,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 74000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400006a"
+        },
+        "date": {
+          "$date": "2026-06-22T21:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 25000,
+        "mileageKm": 48091
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400008a"
+        },
+        "date": {
+          "$date": "2026-05-15T22:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 49000,
+        "mileageKm": 57459
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000035"
+    },
+    "vin": "JTD000538K57ZY16X",
+    "plateNumber": "843 FMR 04",
+    "make": "Kia",
+    "model": "K5",
+    "year": 2020,
+    "category": "sedan",
+    "dailyRate": 27000,
+    "currency": "KZT",
+    "mileageKm": 39300,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f60000000a"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f60000000a"
+      },
+      "name": "Aktobe Airport",
+      "city": "Aktobe"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 7,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 61000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400006d"
+        },
+        "date": {
+          "$date": "2026-11-30T20:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 29000,
+        "mileageKm": 33137
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000051"
+        },
+        "date": {
+          "$date": "2026-04-30T02:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 32000,
+        "mileageKm": 36756
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000036"
+    },
+    "vin": "JTD0005411K8CJ9YG",
+    "plateNumber": "862 MNA 01",
+    "make": "Hyundai",
+    "model": "Tucson",
+    "year": 2020,
+    "category": "suv",
+    "dailyRate": 32000,
+    "currency": "KZT",
+    "mileageKm": 21069,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000003"
+      },
+      "name": "Astana Nurly Zhol Station",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.0,
+      "color": "gray"
+    },
+    "stats": {
+      "totalRentals": 5,
+      "maintenanceCount": 4,
+      "maintenanceCostTotal": 136000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000a4"
+        },
+        "date": {
+          "$date": "2026-07-03T04:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 38000,
+        "mileageKm": 18485
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000071"
+        },
+        "date": {
+          "$date": "2026-05-27T00:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 27000,
+        "mileageKm": 19831
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400003d"
+        },
+        "date": {
+          "$date": "2026-04-09T21:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 26000,
+        "mileageKm": 13725
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000084"
+        },
+        "date": {
+          "$date": "2026-03-22T03:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 45000,
+        "mileageKm": 20463
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000037"
+    },
+    "vin": "JTD00055E7TY2FY1X",
+    "plateNumber": "770 CDM 02",
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2023,
+    "category": "suv",
+    "dailyRate": 35000,
+    "currency": "KZT",
+    "mileageKm": 71956,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000005"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000005"
+      },
+      "name": "Almaty Dostyk Plaza",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "pearl"
+    },
+    "stats": {
+      "totalRentals": 6,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 91000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400004f"
+        },
+        "date": {
+          "$date": "2026-11-07T19:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 47000,
+        "mileageKm": 59015
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400008d"
+        },
+        "date": {
+          "$date": "2026-06-20T03:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 18000,
+        "mileageKm": 65048
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000077"
+        },
+        "date": {
+          "$date": "2026-05-27T21:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 26000,
+        "mileageKm": 66980
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000038"
+    },
+    "vin": "JTD00056F4GG5LWBC",
+    "plateNumber": "394 EKN 01",
+    "make": "Toyota",
+    "model": "Camry",
+    "year": 2024,
+    "category": "sedan",
+    "dailyRate": 28000,
+    "currency": "KZT",
+    "mileageKm": 15355,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 0,
+      "maintenanceCostTotal": 0
+    },
+    "recentMaintenance": []
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f601000039"
+    },
+    "vin": "JTD00057LMF1S8KR6",
+    "plateNumber": "679 CDM 02",
+    "make": "Hyundai",
+    "model": "Sonata",
+    "year": 2023,
+    "category": "sedan",
+    "dailyRate": 26000,
+    "currency": "KZT",
+    "mileageKm": 41289,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000004"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000004"
+      },
+      "name": "Almaty International Airport",
+      "city": "Almaty"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "pearl"
+    },
+    "stats": {
+      "totalRentals": 5,
+      "maintenanceCount": 3,
+      "maintenanceCostTotal": 161000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000a5"
+        },
+        "date": {
+          "$date": "2026-10-07T20:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 43000,
+        "mileageKm": 32817
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400002f"
+        },
+        "date": {
+          "$date": "2026-08-11T23:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 34000,
+        "mileageKm": 36714
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400003f"
+        },
+        "date": {
+          "$date": "2026-04-27T03:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 84000,
+        "mileageKm": 32319
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100003a"
+    },
+    "vin": "JTD00058LE5ZW4T6W",
+    "plateNumber": "394 RTA 17",
+    "make": "Lexus",
+    "model": "ES 250",
+    "year": 2023,
+    "category": "luxury",
+    "dailyRate": 52000,
+    "currency": "KZT",
+    "mileageKm": 58422,
+    "status": "rented",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000007"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000007"
+      },
+      "name": "Shymkent Airport",
+      "city": "Shymkent"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 11,
+      "maintenanceCount": 7,
+      "maintenanceCostTotal": 285000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000ad"
+        },
+        "date": {
+          "$date": "2026-11-23T21:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 37000,
+        "mileageKm": 55285
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c6"
+        },
+        "date": {
+          "$date": "2026-11-20T20:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 42000,
+        "mileageKm": 53514
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000022"
+        },
+        "date": {
+          "$date": "2026-08-03T02:00:00Z"
+        },
+        "type": "brake_pads",
+        "cost": 66000,
+        "mileageKm": 46835
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000082"
+        },
+        "date": {
+          "$date": "2026-07-30T21:00:00Z"
+        },
+        "type": "oil_change",
+        "cost": 44000,
+        "mileageKm": 45866
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f604000042"
+        },
+        "date": {
+          "$date": "2026-07-28T22:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 20000,
+        "mileageKm": 47890
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100003b"
+    },
+    "vin": "JTD00059B2UAD8VRZ",
+    "plateNumber": "402 FMR 01",
+    "make": "Hyundai",
+    "model": "Accent",
+    "year": 2023,
+    "category": "economy",
+    "dailyRate": 16000,
+    "currency": "KZT",
+    "mileageKm": 91442,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000001"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000001"
+      },
+      "name": "Astana Airport",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "petrol",
+      "seats": 5,
+      "engineLiters": 1.6,
+      "color": "silver"
+    },
+    "stats": {
+      "totalRentals": 1,
+      "maintenanceCount": 1,
+      "maintenanceCostTotal": 33000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000c0"
+        },
+        "date": {
+          "$date": "2026-12-01T01:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 33000,
+        "mileageKm": 87398
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6760a1b2c3d4e5f60100003c"
+    },
+    "vin": "JTD00060GCW5C0JFV",
+    "plateNumber": "797 CDM 01",
+    "make": "Toyota",
+    "model": "RAV4",
+    "year": 2024,
+    "category": "suv",
+    "dailyRate": 35000,
+    "currency": "KZT",
+    "mileageKm": 62460,
+    "status": "available",
+    "currentBranchId": {
+      "$oid": "6760a1b2c3d4e5f600000003"
+    },
+    "branch": {
+      "_id": {
+        "$oid": "6760a1b2c3d4e5f600000003"
+      },
+      "name": "Astana Nurly Zhol Station",
+      "city": "Astana"
+    },
+    "specs": {
+      "transmission": "automatic",
+      "fuel": "hybrid",
+      "seats": 5,
+      "engineLiters": 2.5,
+      "color": "black"
+    },
+    "stats": {
+      "totalRentals": 2,
+      "maintenanceCount": 2,
+      "maintenanceCostTotal": 63000
+    },
+    "recentMaintenance": [
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f6040000ae"
+        },
+        "date": {
+          "$date": "2026-11-05T22:00:00Z"
+        },
+        "type": "tire_swap",
+        "cost": 39000,
+        "mileageKm": 53697
+      },
+      {
+        "_id": {
+          "$oid": "6760a1b2c3d4e5f60400007e"
+        },
+        "date": {
+          "$date": "2026-05-18T00:00:00Z"
+        },
+        "type": "inspection",
+        "cost": 24000,
+        "mileageKm": 59238
+      }
+    ]
+  }
+]
